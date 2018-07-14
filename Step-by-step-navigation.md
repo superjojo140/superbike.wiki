@@ -5,3 +5,6 @@ We want to show the user real time information about the next step on his route.
 But all theese steps and instructions are independent of our current geolocation.
 
 That's why we need our own algorithm to calculate what the next step is on our route and generate a suitable user instruction.
+
+![Step by step algorithm](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/Step%20by%20step%20algorithm.svg)
+
