@@ -36,6 +36,20 @@ To do this we need some basic informations dependent on our current location:
 
 ### Let's now try to define the algortihm a little more formal
 
+### We need an object storing all information about the last iteration's values
+
+```javascript
+myRoute.currentValues =
+{
+	timestamp : currentTimestamp,
+	speed : currentSpeed, //calculated by way/time
+	position : {lat : currentLat,lng : currentLng},
+	nextStepIndex : currentIndex, //index in myRoute.steps array
+}
+```
+
+
+
 - Calculate current speed from `distanceSinceLastCall`/`timesinceLastCall`
 - Next step is tracked by `myRoute.currentIndex`
 - Calculate distance to next step (using [Conversion between Coordinates and Meters](https://github.com/superjojo140/superbike/wiki/Conversion-between-Coordinates-and-Meters)
