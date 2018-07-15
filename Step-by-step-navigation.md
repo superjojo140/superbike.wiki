@@ -29,6 +29,10 @@ To do this we need some basic informations dependent on our current location:
 1. When should we call this algorithm again?
     - This should be relative to the time till the next maneuver is necessary.
 
+```javascript
+var nextTriggerTime = Math.min(newDistanceToDestination * NEXT_TRIGGER_TIME / Math.max(1,newSpeed), MAX_TRIGGER_TIME); //use max(1,speed) to avoid dividing by zero
+```
+
 
 ![Step by step algorithm](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/Step%20by%20step%20algorithm.svg)
 
