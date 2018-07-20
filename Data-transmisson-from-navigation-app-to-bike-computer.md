@@ -1,5 +1,10 @@
 # Data transmisson from navigation app to bike computer
 
+Cause the AT-09 Bluetooth Module can only receive 20 Bytes at once, we need to specify a start- and end character. Now we can split up a message into serveral parts of 20 Bytes. The Arduino combines everything written between the start and end character. Thso is done by sendToBluetooth(message); function.
+
+- Start character: `STX` or 2 in decimal
+- End character: `ETX` or 3 in decimal
+
 - Step Description
   - `STX` `M` `M-ID` `STEP MESSAGE` `ETX`
   - where `M` stands for maneuver, `M-ID` gives the id of the maneuver and the assigned arrow and `STEP MESSAGE` gives the info text for this step
