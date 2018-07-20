@@ -5,6 +5,8 @@ Cause the AT-09 Bluetooth Module can only receive 20 Bytes at once, we need to s
 - Start character: `STX` or 2 in decimal
 - End character: `ETX` or 3 in decimal
 
+## Messages
+
 - Step Description
   - `STX` `M` `M-ID` `STEP MESSAGE` `ETX`
   - where `M` stands for maneuver, `M-ID` gives the id of the maneuver and the assigned arrow and `STEP MESSAGE` gives the info text for this step
