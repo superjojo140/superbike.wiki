@@ -23,6 +23,11 @@ ID|maneuver
 6|STRAIGHT
 7|UTURN
 
+- Distance to next step
+  - `STX` `N` `XX` `ETX`
+  - where `N` stands for distance to **n**ext step (don't ask why this letters are so random), `XX` gives the meters to next step as **16Bit** number
+  - you should regularly update the distance to destination by sending a new command based on your navigation calculation
+
 - Time to destination
   - `STX` `D` `HH` `MM` `ETX`
   - where `D` stands for time to **d**estination, `HH` gives the hours and `MM` gives the minutes
