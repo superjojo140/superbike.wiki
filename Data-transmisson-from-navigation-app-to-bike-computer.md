@@ -1,9 +1,14 @@
 # Data transmisson from navigation app to bike computer
 
-Cause the AT-09 Bluetooth Module can only receive 20 Bytes at once, we need to specify a start- and end character. Now we can split up a message into serveral parts of 20 Bytes. The Arduino combines everything written between the start and end character. Thso is done by sendToBluetooth(message); function.
+Cause the AT-09 Bluetooth Module can only receive 20 Bytes at once, we need to specify a start- and end character. Now we can split up a message into serveral parts of 20 Bytes. The Arduino combines everything written between the start and end character. This is done by `sendToBluetooth(message)` function. 
+
 
 - Start character: `STX` or 2 in decimal
 - End character: `ETX` or 3 in decimal
+
+The `sendToBluetooth(message)` function queues the text chunks to the `bluetoothQueue` and triggers the `triggerBluetoothQueue()` fucntion. 
+
+**WARNING:** Before triggering the `triggerBluetoothQueue()` function , make sure, the global variable `bluetoothQueueBusy` is `false`.
 
 ## Messages
 
@@ -26,7 +31,9 @@ ID|maneuver
 - Distance to next step
   - `STX` `N` `XX` `ETX`
   - where `N` stands for distance to **n**ext step (don't ask why this letters are so random), `XX` gives the meters to next step as **16Bit** number
-  - you should regularly update the distance to destination by sending a new command based on your navigation calculation
+  - you should regularly update the distance to destination by sending a new command based on your navigation calculation.
+   - Use ```sendDistanceToNextStep(distance)``` to send new distance to next step from WebApp. `distance` should be given in meters. This function cares about rounding to an integer and split up into the two 8Bit parts of an 16Bit number.
+    - Use ```receiveTimeToDestination(hh,mm)``` to receive new time to destination on Arduino. `hh` are the seconds to destination (Google maps API provides time to destination this way)
 
 - Time to destination
   - `STX` `D` `HH` `MM` `ETX`
