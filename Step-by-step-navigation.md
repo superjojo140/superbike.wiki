@@ -45,10 +45,15 @@ var nextTriggerTime = Math.min(newDistanceToDestination * NEXT_TRIGGER_TIME / Ma
 ```javascript
 myRoute.currentValues =
 {
-	timestamp : currentTimestamp,
-	speed : currentSpeed, //calculated by way/time
-	position : {lat : currentLat,lng : currentLng},
-	nextStepIndex : currentIndex, //index in myRoute.steps array
+	timestamp: newTimestamp,
+	speed: newSpeed,
+	position: newPosition,
+	currentStepIndex: newStepIndex,
+	distanceToDestination: newDistanceToDestination,
+	nextTriggerTime: nextTriggerTime,
+	currentRange: currentRange,
+	stepReached: newStepReached,
+	stepUpdated: isStepUpdated
 }
 ```
 
