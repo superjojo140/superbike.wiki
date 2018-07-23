@@ -15,7 +15,7 @@ The `sendToBluetooth(message)` function queues the text chunks to the `bluetooth
 - Step Description
   - `STX` `M` `M-ID` `STEP MESSAGE` `ETX`
   - where `M` stands for maneuver, `M-ID` gives the id of the maneuver and the assigned arrow and `STEP MESSAGE` gives the info text for this step
-  - Use ```sendStepDescription(MID,stepMessage)``` to send a step Description
+  - Use ```sendStepDescription(maneuverName, stepInstructions)``` to send a step Description
   
 ID|maneuver
 --- | --- 
