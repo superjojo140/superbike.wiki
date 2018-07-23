@@ -38,7 +38,6 @@ var nextTriggerTime = Math.min(newDistanceToDestination * NEXT_TRIGGER_TIME / Ma
 
 
 
-### Let's now try to define the algortihm a little more formal
 
 ### We need an object storing all information about the last iteration's values
 
@@ -59,7 +58,5 @@ myRoute.currentValues =
 
 
 
-- Calculate current speed from `distanceSinceLastCall`/`timesinceLastCall`
-- Next step is tracked by `myRoute.currentIndex`
-- Calculate distance to next step (using [Conversion between Coordinates and Meters](https://github.com/superjojo140/superbike/wiki/Conversion-between-Coordinates-and-Meters)
+
 
