@@ -1,5 +1,5 @@
-# Pictures sometimes say more than 1000 words...
-
+### Pictures sometimes say more than 1000 words...
+![](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/display.jpg)
 ![Front](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/front.jpg)
 ![Front2](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/front2.jpg)
 ![Front2](https://github.com/superjojo140/superbike/blob/master/Documentation/Assets/left.jpg)
